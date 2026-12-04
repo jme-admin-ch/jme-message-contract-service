@@ -9,6 +9,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Dependencies
 - **ch.admin.bit.jeap:jeap-message-contract-service-instance**: 12.28.0 → 13.0.0 (major)
+- **io.rest-assured:json-path-gpath**: added as test dependency, REST Assured 7 no longer brings a JSON path engine with `rest-assured`
 
 ## [8.27.0] - 2026-12-03
 
